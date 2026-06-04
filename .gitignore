@@ -1,0 +1,10 @@
+# Ignore images and large binaries
+assets/images/
+*.exe
+
+# Common ignores
+.idea/
+node_modules/
+.env
+*.log
+.DS_Store

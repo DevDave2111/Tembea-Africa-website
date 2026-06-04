@@ -1,0 +1,1 @@
+    <footer> <h3>Tembea Africa</h3> <p> Explore East Africa Like Never Before. </p> </footer>a
